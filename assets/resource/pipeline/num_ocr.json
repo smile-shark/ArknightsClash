@@ -1,0 +1,45 @@
+{
+  "WhiteNumberFilter": {
+    "recognition": "ColorMatch",
+    "method": 4,
+    "lower": [180, 180, 180],
+    "upper": [255, 255, 255],
+    "count": 3
+  },
+  "NumberOCR0": {
+    "recognition": "OCR",
+    "roi": [353, 668, 52, 21],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  },
+  "NumberOCR1": {
+    "recognition": "OCR",
+    "roi": [455, 668, 40, 19],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  },
+  "NumberOCR2": {
+    "recognition": "OCR",
+    "roi": [534, 667, 43, 22],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  },
+  "NumberOCR3": {
+    "recognition": "OCR",
+    "roi": [708, 667, 49, 21],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  },
+  "NumberOCR4": {
+    "recognition": "OCR",
+    "roi": [789, 667, 45, 21],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  },
+  "NumberOCR5": {
+    "recognition": "OCR",
+    "roi": [872, 668, 52, 21],
+    "expected": ["\\d+"],
+    "color_filter": "WhiteNumberFilter"
+  }
+}
